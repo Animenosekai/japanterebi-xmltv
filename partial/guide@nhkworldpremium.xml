@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?><tv date="20261204">
 <channel id="NHKWorldPremium.jp"><display-name>NHK World Premium</display-name><icon src="https://i.imgur.com/4ESi2La.png"/><url>https://nhkworldpremium.com</url></channel>
 <channel id="NHKWorldPremium.jp"><display-name>NHK World Premium</display-name><icon src="https://i.imgur.com/4ESi2La.png"/><url>https://nhkworldpremium.com</url></channel>
+<programme start="20261203150000 +0000" stop="20261203152900 +0000" channel="NHKWorldPremium.jp"><title lang="en">TBA</title></programme>
 <programme start="20261203152900 +0000" stop="20261203153000 +0000" channel="NHKWorldPremium.jp"><title lang="en">World Weather</title></programme>
 <programme start="20261203153000 +0000" stop="20261203160000 +0000" channel="NHKWorldPremium.jp"><title lang="en">Familiarization with Japanese Traditional Performing Arts</title></programme>
 <programme start="20261203160000 +0000" stop="20261203160500 +0000" channel="NHKWorldPremium.jp"><title lang="en">Child-Rearing Hints &amp; Tips mini</title></programme>
@@ -70,6 +71,7 @@
 <programme start="20261204143000 +0000" stop="20261204144000 +0000" channel="NHKWorldPremium.jp"><title lang="en">News Commentary</title></programme>
 <programme start="20261204144000 +0000" stop="20261204144500 +0000" channel="NHKWorldPremium.jp"><title lang="en">News &amp; Weather</title></programme>
 <programme start="20261204144500 +0000" stop="20261204152900 +0000" channel="NHKWorldPremium.jp"><title lang="en">International News Report 2026</title></programme>
+<programme start="20261203150000 +0000" stop="20261203152900 +0000" channel="NHKWorldPremium.jp"><title lang="ja">未定</title></programme>
 <programme start="20261203152900 +0000" stop="20261203153000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261203153000 +0000" stop="20261203160000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">芸能きわみ堂</title><sub-title lang="ja">文楽「寿柱立万歳（ことぶきはしらだてまんざい）」</sub-title></programme>
 <programme start="20261203160000 +0000" stop="20261203160500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">まいにちスクスク</title></programme>
@@ -426,10 +428,12 @@
 <programme start="20261207033000 +0000" stop="20261207034500 +0000" channel="NHKWorldPremium.jp"><title lang="en">Drama Serial Encore &quot;Hiyokko&quot;</title><sub-title lang="en">Ep. 86</sub-title></programme>
 <programme start="20261207034500 +0000" stop="20261207040000 +0000" channel="NHKWorldPremium.jp"><title lang="en">Drama Serial &quot;Blossom&quot;</title><sub-title lang="en">Ep. 51</sub-title></programme>
 <programme start="20261207040000 +0000" stop="20261207040500 +0000" channel="NHKWorldPremium.jp"><title lang="en">News</title></programme>
-<programme start="20261207040500 +0000" stop="20261207055000 +0000" channel="NHKWorldPremium.jp"><title lang="en">News Around Japan</title></programme>
-<programme start="20261207055000 +0000" stop="20261207055500 +0000" channel="NHKWorldPremium.jp"><title lang="en">World Weather</title></programme>
-<programme start="20261207055500 +0000" stop="20261207060000 +0000" channel="NHKWorldPremium.jp"><title lang="en">World Music Album</title></programme>
-<programme start="20261207060000 +0000" stop="20261207061000 +0000" channel="NHKWorldPremium.jp"><title lang="en">News &amp; Weather</title></programme>
+<programme start="20261207040500 +0000" stop="20261207045500 +0000" channel="NHKWorldPremium.jp"><title lang="en">News Around Japan</title></programme>
+<programme start="20261207045500 +0000" stop="20261207050000 +0000" channel="NHKWorldPremium.jp"><title lang="en">News &amp; Weather</title></programme>
+<programme start="20261207050000 +0000" stop="20261207053000 +0000" channel="NHKWorldPremium.jp"><title lang="en">Transcending Happiness</title></programme>
+<programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="NHKWorldPremium.jp"><title lang="en">NHK ACADEMIA</title><sub-title lang="en">&quot;Okuda Tomoshi&quot; Part 1</sub-title></programme>
+<programme start="20261207060000 +0000" stop="20261207060500 +0000" channel="NHKWorldPremium.jp"><title lang="en">World Weather</title></programme>
+<programme start="20261207060500 +0000" stop="20261207061000 +0000" channel="NHKWorldPremium.jp"><title lang="en">World Music Album</title></programme>
 <programme start="20261207061000 +0000" stop="20261207065500 +0000" channel="NHKWorldPremium.jp"><title lang="en">Songs of Our Generation Special: Nakamori Akina</title></programme>
 <programme start="20261207065500 +0000" stop="20261207074000 +0000" channel="NHKWorldPremium.jp"><title lang="en">The Fountain of Ancient Wisdom</title><sub-title lang="en">&quot;Hojo Ujimasa&quot;</sub-title></programme>
 <programme start="20261207074000 +0000" stop="20261207081000 +0000" channel="NHKWorldPremium.jp"><title lang="en">Actor Koyuki and the Fermenting Master, Grandma</title></programme>
@@ -484,10 +488,12 @@
 <programme start="20261207033000 +0000" stop="20261207034500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">連続テレビ小説・アンコール「ひよっこ」</title><sub-title lang="ja">（86）</sub-title></programme>
 <programme start="20261207034500 +0000" stop="20261207040000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">連続テレビ小説「ブラッサム」</title><sub-title lang="ja">（51）</sub-title></programme>
 <programme start="20261207040000 +0000" stop="20261207040500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース</title></programme>
-<programme start="20261207040500 +0000" stop="20261207055000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">列島ニュース</title></programme>
-<programme start="20261207055000 +0000" stop="20261207055500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
-<programme start="20261207055500 +0000" stop="20261207060000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">名曲アルバム</title></programme>
-<programme start="20261207060000 +0000" stop="20261207061000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース・気象情報</title></programme>
+<programme start="20261207040500 +0000" stop="20261207045500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">列島ニュース</title></programme>
+<programme start="20261207045500 +0000" stop="20261207050000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース・気象情報</title></programme>
+<programme start="20261207050000 +0000" stop="20261207053000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">超越ハピネス</title><sub-title lang="ja">セクシュアリティーが違っても一緒なら輝ける</sub-title></programme>
+<programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">NHKアカデミア</title><sub-title lang="ja">奥田知志（前編）“なんちゃって家族”をつくる</sub-title></programme>
+<programme start="20261207060000 +0000" stop="20261207060500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
+<programme start="20261207060500 +0000" stop="20261207061000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">名曲アルバム</title></programme>
 <programme start="20261207061000 +0000" stop="20261207065500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">SONGSスペシャル</title><sub-title lang="ja">中森明菜　～明菜オールタイム・ベスト～</sub-title></programme>
 <programme start="20261207065500 +0000" stop="20261207074000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">先人たちの底力　知恵泉（ちえいず）</title><sub-title lang="ja">北条氏政　愚将にあらず！悲運の知将</sub-title></programme>
 <programme start="20261207074000 +0000" stop="20261207081000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">小雪と発酵おばあちゃん</title><sub-title lang="ja">千葉・「もったいない」がごちそうに！？とうぞ</sub-title></programme>
@@ -642,7 +648,7 @@
 <programme start="20261210095500 +0000" stop="20261210100000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261210100000 +0000" stop="20261210103000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">NHKニュース7</title></programme>
 <programme start="20261210103000 +0000" stop="20261210111500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">あしたが変わるトリセツショー</title><sub-title lang="ja">疲労撃退！「疲れにくい体」を手に入れる方法</sub-title></programme>
-<programme start="20261210111500 +0000" stop="20261210114300 +0000" channel="NHKWorldPremium.jp"><title lang="ja">特別番組</title></programme>
+<programme start="20261210111500 +0000" stop="20261210114300 +0000" channel="NHKWorldPremium.jp"><title lang="ja">1分小説</title><sub-title lang="ja">川島明MC新番組！芸能人が600字のショート小説で競い合う</sub-title></programme>
 <programme start="20261210114300 +0000" stop="20261210114500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261210114500 +0000" stop="20261210120000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">首都圏ニュース845</title></programme>
 <programme start="20261210120000 +0000" stop="20261210130000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュースウオッチ9</title></programme>
@@ -845,7 +851,7 @@
 <programme start="20261210095500 +0000" stop="20261210100000 +0000" channel="NHKWorldPremium.jp"><title lang="en">World Weather</title></programme>
 <programme start="20261210100000 +0000" stop="20261210103000 +0000" channel="NHKWorldPremium.jp"><title lang="en">NHK News 7</title></programme>
 <programme start="20261210103000 +0000" stop="20261210111500 +0000" channel="NHKWorldPremium.jp"><title lang="en">The &quot;Instruction Manual&quot; Show</title><sub-title lang="en">&quot;Resilient Body&quot;</sub-title></programme>
-<programme start="20261210111500 +0000" stop="20261210114300 +0000" channel="NHKWorldPremium.jp"><title lang="en">Special Program</title></programme>
+<programme start="20261210111500 +0000" stop="20261210114300 +0000" channel="NHKWorldPremium.jp"><title lang="en">1 MINUTE STORIES</title></programme>
 <programme start="20261210114300 +0000" stop="20261210114500 +0000" channel="NHKWorldPremium.jp"><title lang="en">World Weather</title></programme>
 <programme start="20261210114500 +0000" stop="20261210120000 +0000" channel="NHKWorldPremium.jp"><title lang="en">NHK News 845</title></programme>
 <programme start="20261210120000 +0000" stop="20261210130000 +0000" channel="NHKWorldPremium.jp"><title lang="en">News Watch 9</title></programme>
