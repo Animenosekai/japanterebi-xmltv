@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?><tv date="20261205">
 <channel id="NHKWorldPremium.jp"><display-name>NHK World Premium</display-name><icon src="https://i.imgur.com/4ESi2La.png"/><url>https://nhkworldpremium.com</url></channel>
 <channel id="NHKWorldPremium.jp"><display-name>NHK World Premium</display-name><icon src="https://i.imgur.com/4ESi2La.png"/><url>https://nhkworldpremium.com</url></channel>
+<programme start="20261204150000 +0000" stop="20261204152900 +0000" channel="NHKWorldPremium.jp"><title lang="ja">未定</title></programme>
 <programme start="20261204152900 +0000" stop="20261204153000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261204153000 +0000" stop="20261204161300 +0000" channel="NHKWorldPremium.jp"><title lang="ja">【特選！時代劇】あきない世傳　金と銀3</title><sub-title lang="ja">＜新＞（1）「結の嫁入り」</sub-title></programme>
 <programme start="20261204161300 +0000" stop="20261204161500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ミニ番組</title></programme>
@@ -67,6 +68,7 @@
 <programme start="20261205135500 +0000" stop="20261205140000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース・気象情報</title></programme>
 <programme start="20261205140000 +0000" stop="20261205143000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">Venue101</title><sub-title lang="ja">Presents BE:FIRST　まだ見ぬ世界へ</sub-title></programme>
 <programme start="20261205143000 +0000" stop="20261205160000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">悪魔の手毬唄</title><sub-title lang="ja">前編</sub-title></programme>
+<programme start="20261204150000 +0000" stop="20261204152900 +0000" channel="NHKWorldPremium.jp"><title lang="en">TBA</title></programme>
 <programme start="20261204152900 +0000" stop="20261204153000 +0000" channel="NHKWorldPremium.jp"><title lang="en">World Weather</title></programme>
 <programme start="20261204153000 +0000" stop="20261204161300 +0000" channel="NHKWorldPremium.jp"><title lang="en">Samurai Drama Selections &quot;The Way of Commerce: Gold and Silver 3&quot;</title><sub-title lang="en">Ep. 1（New）</sub-title></programme>
 <programme start="20261204161300 +0000" stop="20261204161500 +0000" channel="NHKWorldPremium.jp"><title lang="en">Mini Program</title></programme>
