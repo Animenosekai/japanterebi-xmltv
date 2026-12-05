@@ -1,78 +1,100 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261204">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261205">
 <channel id="TokyoMX1.jp"><display-name>Tokyo MX1</display-name><icon src="https://i.imgur.com/igia8OX.png"/><url>https://s.mxtv.jp</url></channel>
 <channel id="TokyoMX2.jp"><display-name>Tokyo MX2</display-name><icon src="https://i.imgur.com/SwvuR00.png"/><url>https://s.mxtv.jp</url></channel>
-<programme start="20261203200000 +0000" stop="20261203203000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">レトロな気分</desc></programme>
-<programme start="20261203203000 +0000" stop="20261203210000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261203210000 +0000" stop="20261203220000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">玉川上水編</desc></programme>
-<programme start="20261203220000 +0000" stop="20261203220800 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">ねこの足跡＆看板猫編</desc></programme>
-<programme start="20261203220800 +0000" stop="20261203223000 +0000" channel="TokyoMX2.jp"><title lang="ja">ごりやくさん【再】【字】</title><desc lang="ja">日前神宮・國懸神宮</desc></programme>
-<programme start="20261203223000 +0000" stop="20261203230000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261203230000 +0000" stop="20261203233000 +0000" channel="TokyoMX2.jp"><title lang="ja">クッキングパパ ＃４７</title><desc lang="ja"/></programme>
-<programme start="20261203233000 +0000" stop="20261204024000 +0000" channel="TokyoMX2.jp"><title lang="ja">東京マーケットワイド 第１部【デ】</title><desc lang="ja">東証アローズから市況を完全生中継！プライム・スタンダード・グロースなど各市場の個別銘柄の値動きをリアルタイムで解説。アナリストが相場動向を分析、企業の最新情報も</desc></programme>
-<programme start="20261204024000 +0000" stop="20261204025500 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204025500 +0000" stop="20261204030000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">東京の伝統工芸篇</desc></programme>
-<programme start="20261204030000 +0000" stop="20261204032900 +0000" channel="TokyoMX2.jp"><title lang="ja">どさんこクッキング</title><desc lang="ja">この冬食べたい！鍋アラカルト</desc></programme>
-<programme start="20261204032900 +0000" stop="20261204065000 +0000" channel="TokyoMX2.jp"><title lang="ja">東京マーケットワイド 第２部【デ】</title><desc lang="ja">東証アローズから市況を完全生中継！プライム・スタンダード・グロースなど各市場の個別銘柄の値動きをリアルタイムで解説。アナリストが相場動向を分析、企業の最新情報も</desc></programme>
-<programme start="20261204065000 +0000" stop="20261204120000 +0000" channel="TokyoMX2.jp"><title lang="ja">東京シティ競馬中継</title><desc lang="ja">「新馬」「しながわ防災区民憲章賞」「しながわ水族館３５周年記念賞」「はくたか特別」「子どもの未来応援賞」「しあわせ多彩区賞」「しながわ魅力発掘賞」ほか</desc></programme>
-<programme start="20261204120000 +0000" stop="20261204123000 +0000" channel="TokyoMX2.jp"><title lang="ja">お買い物情報</title><desc lang="ja"/></programme>
-<programme start="20261204123000 +0000" stop="20261204130000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204130000 +0000" stop="20261204140000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＷＯＲＬＤ ＭＡＲＫＥＴＺ</title><desc lang="ja">国内夜間取引・為替市場・欧州株式市場・米国株式市場の動向をＬＩＶＥで解説</desc></programme>
-<programme start="20261204140000 +0000" stop="20261204150000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">浪漫点描 散歩の風景 初夏２</desc></programme>
-<programme start="20261204150000 +0000" stop="20261204153000 +0000" channel="TokyoMX2.jp"><title lang="ja">Ｔｏｋｙｏ Ｐｈｏｔｏ Ｌｉｂｒａｒｙ</title><desc lang="ja">京成上野から西郷どん、不忍池へ</desc></programme>
-<programme start="20261204153000 +0000" stop="20261204160000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">ブリキの時間箱②</desc></programme>
-<programme start="20261204160000 +0000" stop="20261204163000 +0000" channel="TokyoMX2.jp"><title lang="ja">Ｔｏｋｙｏ Ｐｈｏｔｏ Ｌｉｂｒａｒｙ</title><desc lang="ja">４社５路線、赤く灯る北千住</desc></programme>
-<programme start="20261204163000 +0000" stop="20261204170000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">あきる野編</desc></programme>
-<programme start="20261204170000 +0000" stop="20261204180000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">東京ＢＡＹクルーズ</desc></programme>
-<programme start="20261204180000 +0000" stop="20261204190000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">江戸川区自然動物園</desc></programme>
-<programme start="20261204190000 +0000" stop="20261204200000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">東京点描 上野そして芝</desc></programme>
-<programme start="20261203200000 +0000" stop="20261203203000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261203203000 +0000" stop="20261203210000 +0000" channel="TokyoMX1.jp"><title lang="ja">ドラマ「柴公園」 ★第１０話「まいにち」【再】【終】【字】</title><desc lang="ja"/></programme>
-<programme start="20261203210000 +0000" stop="20261203213000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261203213000 +0000" stop="20261203220000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261203220000 +0000" stop="20261203223000 +0000" channel="TokyoMX1.jp"><title lang="ja">【生】Ｗａｋｅ Ｕｐ ７ ★海外から都内のニュースまで！あさの３０分があなたを創る</title><desc lang="ja">東京のいまを読み解く朝の報道番組！海外から都内のニュースまで！あさの３０分があなたを創る！▼出演は千葉真由佳と気象予報士の櫻田雅信</desc></programme>
-<programme start="20261203223000 +0000" stop="20261203230000 +0000" channel="TokyoMX1.jp"><title lang="ja">原田伸郎のめざせパーゴルフⅢ</title><desc lang="ja">西 智子プロ・岩永梨花２</desc></programme>
-<programme start="20261203230000 +0000" stop="20261203233000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261203233000 +0000" stop="20261204000000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204000000 +0000" stop="20261204003000 +0000" channel="TokyoMX1.jp"><title lang="ja">お買い物情報</title><desc lang="ja"/></programme>
-<programme start="20261204003000 +0000" stop="20261204010000 +0000" channel="TokyoMX1.jp"><title lang="ja">洋上の楽園クルーズ</title><desc lang="ja">「大西洋の楽園へ 陽気なカナリア諸島クルーズ」</desc></programme>
-<programme start="20261204010000 +0000" stop="20261204013000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204013000 +0000" stop="20261204020000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204020000 +0000" stop="20261204020400 +0000" channel="TokyoMX1.jp"><title lang="ja">ＴＯＫＹＯ ＭＸ ＮＥＷＳ</title><desc lang="ja">東京の様々なニュースをお伝えします。</desc></programme>
-<programme start="20261204020400 +0000" stop="20261204030000 +0000" channel="TokyoMX1.jp"><title lang="ja">中国ドラマ「長風渡～あなたと綴る、運命の縁～」 ★第３話「花嫁の決意」</title><desc lang="ja">第３話「花嫁の決意」〔字幕スーパー〕</desc></programme>
-<programme start="20261204030000 +0000" stop="20261204033000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204033000 +0000" stop="20261204040000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204040000 +0000" stop="20261204040400 +0000" channel="TokyoMX1.jp"><title lang="ja">ＴＯＫＹＯ ＭＸ ＮＥＷＳ</title><desc lang="ja">東京の様々なニュースをお伝えします。</desc></programme>
-<programme start="20261204040400 +0000" stop="20261204045900 +0000" channel="TokyoMX1.jp"><title lang="ja">韓国ドラマ「薯童謠 ソドンヨ」 ★第６２話「揺れ動く法王の心」〔字幕スーパー〕</title><desc lang="ja">韓国ドラマ史上初めて三国時代の百済を舞台に描いた壮大な歴史ロマン大作！</desc></programme>
-<programme start="20261204045900 +0000" stop="20261204053000 +0000" channel="TokyoMX1.jp"><title lang="ja">【生】都知事定例会見</title><desc lang="ja"/></programme>
-<programme start="20261204053000 +0000" stop="20261204055900 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204055900 +0000" stop="20261204060000 +0000" channel="TokyoMX1.jp"><title lang="ja">フラッシュ天気（初音ミク「マジカルミライ」ｖｅｒ．）</title><desc lang="ja"/></programme>
-<programme start="20261204060000 +0000" stop="20261204060400 +0000" channel="TokyoMX1.jp"><title lang="ja">ＴＯＫＹＯ ＭＸ ＮＥＷＳ</title><desc lang="ja">東京の様々なニュースをお伝えします。</desc></programme>
-<programme start="20261204060400 +0000" stop="20261204070000 +0000" channel="TokyoMX1.jp"><title lang="ja">大岡越前 ★「義賊つむじ風の仇討ち」</title><desc lang="ja">“大岡裁き”のことばで、名裁判官として知られている大岡越前守忠相を、八代将軍吉宗の享保の改革の一翼をにない、大江戸改革の立役者となった改革者の面から描いている。</desc></programme>
-<programme start="20261204070000 +0000" stop="20261204073000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204073000 +0000" stop="20261204080000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204080000 +0000" stop="20261204085900 +0000" channel="TokyoMX1.jp"><title lang="ja">【生】５時に夢中！ ★金曜はゲストデー細木かおり スキャンダル起こしそうなのは誰？【デ】</title><desc lang="ja">平日夕方の大人の秘密基地テレビ！▼金曜はゲストデー！細木かおり▼金曜メンバーで来年スキャンダルを起こしそうなのは誰だ？▼青井実のどっちのニュースショー！</desc></programme>
-<programme start="20261204085900 +0000" stop="20261204093000 +0000" channel="TokyoMX1.jp"><title lang="ja">湯ったり温泉バラエティ 原田龍二の日本全国！湯一無二 ★夏こそ熱い生温泉！【再】</title><desc lang="ja">原田龍二が個性豊かなスタッフたちと日本全国の絶景秘湯を目指す冒険バラエティ！誰も知らない、湯一無二の温泉をお届けします。</desc></programme>
-<programme start="20261204093000 +0000" stop="20261204100000 +0000" channel="TokyoMX1.jp"><title lang="ja">【秘密戦隊ゴレンジャー５０周年記念】秘密戦隊ゴレンジャー ＃７２</title><desc lang="ja">＃７２「青い機密!!解体されたバリドリーン」</desc></programme>
-<programme start="20261204100000 +0000" stop="20261204103000 +0000" channel="TokyoMX1.jp"><title lang="ja">仮面ライダースーパー１【ＨＤ】 ＃４４「ニョキ・ニョキのびるハシゴ怪人の魔手」</title><desc lang="ja">ファイブハンドを操るコードネーム“スーパー１”闇の王国・ドグマを倒せ！</desc></programme>
-<programme start="20261204103000 +0000" stop="20261204105700 +0000" channel="TokyoMX1.jp"><title lang="ja">新幹線変形ロボ シンカリオン ＃３５「団結!!シンカリオン ７００トリニティー」【再】</title><desc lang="ja"/></programme>
-<programme start="20261204105700 +0000" stop="20261204115700 +0000" channel="TokyoMX1.jp"><title lang="ja">【生】堀潤 Ｌｉｖｅ Ｊｕｎｃｔｉｏｎ ★クロマグロ漁獲枠２５％拡大 会議閉幕で価格は</title><desc lang="ja">ジャーナリスト堀潤が独自目線で伝える報道番組▼谷本有香と堤伸輔と荘口彰久が出演！／キャスター・田中陽南／気象予報士・田中健太郎</desc></programme>
-<programme start="20261204115700 +0000" stop="20261204122500 +0000" channel="TokyoMX1.jp"><title lang="ja">【生】堀潤激論サミット ★ＮＨＫ「飲み会ルール」に賛否…酒席リスクどう防ぐ</title><desc lang="ja">いま注目のニュースや話題の出来事を議論する「堀潤 激論サミット」▼テーマ『ＮＨＫ「飲み会ルール」に賛否…酒席リスクどう防ぐ』▼谷本有香と堤伸輔と荘口彰久が出演！</desc></programme>
-<programme start="20261204122500 +0000" stop="20261204125400 +0000" channel="TokyoMX1.jp"><title lang="ja">蒼き伝承 － Ｗｅｌｓｈ ＆ Ｓｈｅｄａｒ ＃１０</title><desc lang="ja">平和な未来を目指し、少年たちの冒険が今、始まる。</desc></programme>
-<programme start="20261204125400 +0000" stop="20261204130000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＶＩＶＡ！ ＴＯＫＹＯ ＭＩＮＡ ★厚切り豚バラの絶品豚丼 トクヤマムネタカ</title><desc lang="ja">本日のお客様はフォトグラファーのトクヤマムネタカさん。</desc></programme>
-<programme start="20261204130000 +0000" stop="20261204133000 +0000" channel="TokyoMX1.jp"><title lang="ja">イナズマイレブン 世界への挑戦！！編 ＃１２６「涙の卒業式！」</title><desc lang="ja"/></programme>
-<programme start="20261204133000 +0000" stop="20261204140000 +0000" channel="TokyoMX1.jp"><title lang="ja">≠ＭＥ 櫻井ももの 夢カラセッション♪ ★ゲスト 鈴木このみ</title><desc lang="ja">圧倒的な歌唱力とバラエティ番組での活躍で人気急上昇中の、ももきゅんこと≠ＭＥ・櫻井ももが、豪華な“歌うま”ゲストたちと歌唱セッション！</desc></programme>
-<programme start="20261204140000 +0000" stop="20261204143000 +0000" channel="TokyoMX1.jp"><title lang="ja">溺愛 ～ 実は、最強ヒーロー ～ ＃６【字】</title><desc lang="ja">シリーズ累計３，４００万ＤＬ突破の大ヒットコミックを実写ドラマ化！一途すぎるハイスペック年下男子が贈る、痛快！最強ヒーロー恋愛譚、ここに始動ーー！</desc></programme>
-<programme start="20261204143000 +0000" stop="20261204150000 +0000" channel="TokyoMX1.jp"><title lang="ja">テムパル～アイテムの力～ ＃１０「完璧な金属」</title><desc lang="ja">「強いアイテムが手に入らないなら、作ればいい！」強欲で打算的、妙な根気と情の深さを持つグリードが、アイテム制作の力を武器に、〈ＳＡＴＩＳＦＹ〉を大きく揺るがす。</desc></programme>
-<programme start="20261204150000 +0000" stop="20261204153000 +0000" channel="TokyoMX1.jp"><title lang="ja">うちの弟どもがすみません ＃２２「波立つ恋の嵐」</title><desc lang="ja">新米長女と個性豊かな弟４人とのにぎやかな毎日が織りなす、スイートホームラブコメ開幕！</desc></programme>
-<programme start="20261204153000 +0000" stop="20261204160000 +0000" channel="TokyoMX1.jp"><title lang="ja">とある暗部の少女共棲 ＃９「救出」</title><desc lang="ja">これは、暴力と非道と背徳にまみれた、かなり変わった能力者の少女たちの日常と絆と、深い深い『闇』を描く物語。</desc></programme>
-<programme start="20261204160000 +0000" stop="20261204163000 +0000" channel="TokyoMX1.jp"><title lang="ja">お買い物情報</title><desc lang="ja"/></programme>
-<programme start="20261204163000 +0000" stop="20261204170000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204170000 +0000" stop="20261204172900 +0000" channel="TokyoMX1.jp"><title lang="ja">私がひとりで生きてくなんて ★第６話</title><desc lang="ja">夫の突然の離婚宣告から始まる…!?バツイチ元専業主婦の人生やり直しストーリー。</desc></programme>
-<programme start="20261204172900 +0000" stop="20261204173000 +0000" channel="TokyoMX1.jp"><title lang="ja">フラッシュ天気（初音ミク「マジカルミライ」ｖｅｒ．）</title><desc lang="ja"/></programme>
-<programme start="20261204173000 +0000" stop="20261204180000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261204180000 +0000" stop="20261204183000 +0000" channel="TokyoMX1.jp"><title lang="ja">お買い物情報</title><desc lang="ja"/></programme>
-<programme start="20261204183000 +0000" stop="20261204184500 +0000" channel="TokyoMX1.jp"><title lang="ja">ふるさと百景　城西・城北</title><desc lang="ja"/></programme>
-<programme start="20261204184500 +0000" stop="20261204190000 +0000" channel="TokyoMX1.jp"><title lang="ja">路面電車のある風景</title><desc lang="ja"/></programme>
-<programme start="20261204190000 +0000" stop="20261204193000 +0000" channel="TokyoMX1.jp"><title lang="ja">お買い物情報</title><desc lang="ja"/></programme>
-<programme start="20261204193000 +0000" stop="20261204200000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261204200000 +0000" stop="20261204210000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">浪漫点描 散歩の風景 初夏１</desc></programme>
+<programme start="20261204210000 +0000" stop="20261204220000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">水と自然と雑貨屋さん</desc></programme>
+<programme start="20261204220000 +0000" stop="20261204223000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261204223000 +0000" stop="20261204224500 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">Ｐａｒｋ Ｌｉｆｅ～犬と、風のある午後～</desc></programme>
+<programme start="20261204224500 +0000" stop="20261204230000 +0000" channel="TokyoMX2.jp"><title lang="ja">魅せます！とちブラ～とちぎブランド・ぶらり～ ★実は日本一！とちぎの果実酒【手】</title><desc lang="ja">とちぎ未来大使が栃木県の様々な魅力を紹介します。</desc></programme>
+<programme start="20261204230000 +0000" stop="20261204233000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261204233000 +0000" stop="20261205000000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205000000 +0000" stop="20261205003000 +0000" channel="TokyoMX2.jp"><title lang="ja">宝塚カフェブレイク ★今回ジェイクはラブラブ！指輪までしちゃう稀惺かずとの素顔【再】</title><desc lang="ja">東京宝塚劇場公演『ＲＲＲ×ＴＡＫＡ“Ｒ”ＡＺＵＫＡ～√Ｒａｍａ～』に出演している稀惺かずとさんが登場!!その魅力を存分に引き出します。</desc></programme>
+<programme start="20261205003000 +0000" stop="20261205010000 +0000" channel="TokyoMX2.jp"><title lang="ja">Ｇｏｏｄ　Ｌｕｃｋ！　★三浦桃香プロ　絶好調！</title><desc lang="ja">芹澤名人、三浦桃香プロが、ゲストを交えて真剣プレーと楽しいトークを展開！また、ジュニアゴルファーに夢と希望を与える取り組みも行っていきます。レッスンコーナーも！</desc></programme>
+<programme start="20261205010000 +0000" stop="20261205013000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205013000 +0000" stop="20261205020000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205020000 +0000" stop="20261205023000 +0000" channel="TokyoMX2.jp"><title lang="ja">パンプキン・シザーズ　＃１８「小さな戦力」【再】</title><desc lang="ja">“戦災”という名のもう一つの戦争ーー。</desc></programme>
+<programme start="20261205023000 +0000" stop="20261205030000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">散歩の風景 池上線の通る街角</desc></programme>
+<programme start="20261205030000 +0000" stop="20261205030500 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">散歩の風景 北総</desc></programme>
+<programme start="20261205030500 +0000" stop="20261205033000 +0000" channel="TokyoMX2.jp"><title lang="ja">ごりやくさん【再】【字】</title><desc lang="ja">富士山本宮浅間大社</desc></programme>
+<programme start="20261205033000 +0000" stop="20261205040000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205040000 +0000" stop="20261205050000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">東京の伝統工芸篇</desc></programme>
+<programme start="20261205050000 +0000" stop="20261205050500 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">東京点描 城西２</desc></programme>
+<programme start="20261205050500 +0000" stop="20261205053000 +0000" channel="TokyoMX2.jp"><title lang="ja">ごりやくさん【再】【字】</title><desc lang="ja">妙義神社</desc></programme>
+<programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205060000 +0000" stop="20261205063800 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">にゃんタレＭｏｖｉｅ</desc></programme>
+<programme start="20261205063800 +0000" stop="20261205070000 +0000" channel="TokyoMX2.jp"><title lang="ja">ごりやくさん【再】【字】</title><desc lang="ja">箱根神社</desc></programme>
+<programme start="20261205070000 +0000" stop="20261205073000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205073000 +0000" stop="20261205073800 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">浪漫点描 旅する言葉</desc></programme>
+<programme start="20261205073800 +0000" stop="20261205080000 +0000" channel="TokyoMX2.jp"><title lang="ja">日本ふるさと百景【字】</title><desc lang="ja">埼玉編３</desc></programme>
+<programme start="20261205080000 +0000" stop="20261205083000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205083000 +0000" stop="20261205083800 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">路面電車のある風景 その１</desc></programme>
+<programme start="20261205083800 +0000" stop="20261205090000 +0000" channel="TokyoMX2.jp"><title lang="ja">ごりやくさん【再】【字】</title><desc lang="ja">総集編（１３－１７）</desc></programme>
+<programme start="20261205090000 +0000" stop="20261205093000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205093000 +0000" stop="20261205093800 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">東京点描 谷中・根津・千駄木</desc></programme>
+<programme start="20261205093800 +0000" stop="20261205100000 +0000" channel="TokyoMX2.jp"><title lang="ja">ごりやくさん【再】【字】</title><desc lang="ja">太宰府天満宮</desc></programme>
+<programme start="20261205100000 +0000" stop="20261205103000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205103000 +0000" stop="20261205110000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205113000 +0000" stop="20261205113800 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">【改】Ａｒｔｉｓｔ</desc></programme>
+<programme start="20261205113800 +0000" stop="20261205120000 +0000" channel="TokyoMX2.jp"><title lang="ja">ごりやくさん【字】</title><desc lang="ja">宇佐神宮</desc></programme>
+<programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205123000 +0000" stop="20261205130000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205130000 +0000" stop="20261205140000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">散歩の風景 横浜・湘南・箱根</desc></programme>
+<programme start="20261205140000 +0000" stop="20261205141000 +0000" channel="TokyoMX2.jp"><title lang="ja">笑ゥせぇるすまん　＃６３「離婚倶楽部」</title><desc lang="ja"/></programme>
+<programme start="20261205141000 +0000" stop="20261205143000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">東京ＢＡＹクルーズ</desc></programme>
+<programme start="20261205143000 +0000" stop="20261205150000 +0000" channel="TokyoMX2.jp"><title lang="ja">Ｔｏｋｙｏ　Ｐｈｏｔｏ　Ｌｉｂｒａｒｙ</title><desc lang="ja">緑と影のコントラスト、武蔵境</desc></programme>
+<programme start="20261205150000 +0000" stop="20261205153000 +0000" channel="TokyoMX2.jp"><title lang="ja">Ｔｏｋｙｏ　Ｐｈｏｔｏ　Ｌｉｂｒａｒｙ</title><desc lang="ja">２両の電車が行く西新井大師</desc></programme>
+<programme start="20261205153000 +0000" stop="20261205160000 +0000" channel="TokyoMX2.jp"><title lang="ja">Ｔｏｋｙｏ　Ｐｈｏｔｏ　Ｌｉｂｒａｒｙ</title><desc lang="ja">有楽町と神田、明治のレンガとガード下</desc></programme>
+<programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">散歩の風景 墨田・台東・日本橋・東京ＢＡＹ</desc></programme>
+<programme start="20261205170000 +0000" stop="20261205173000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＣＭ　ＩＮＤＥＸ</title><desc lang="ja">ヒットＣＭ情報３０分！「月例ＣＭ好感度調査」をもとに、最新のヒットＣＭや話題のＣＭを紹介。</desc></programme>
+<programme start="20261205173000 +0000" stop="20261205180000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">玉川上水編</desc></programme>
+<programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">工場夜景クルーズ</desc></programme>
+<programme start="20261205190000 +0000" stop="20261205200000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">にゃんタレＭｏｖｉｅ</desc></programme>
+<programme start="20261204200000 +0000" stop="20261204203000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261204203000 +0000" stop="20261204210000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261204210000 +0000" stop="20261204212500 +0000" channel="TokyoMX1.jp"><title lang="ja">日本ふるさと百景【再】【字】</title><desc lang="ja">京都編</desc></programme>
+<programme start="20261204212500 +0000" stop="20261204213000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261204213000 +0000" stop="20261204220000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261204220000 +0000" stop="20261204223000 +0000" channel="TokyoMX1.jp"><title lang="ja">湯ったり温泉バラエティ 原田龍二の日本全国！湯一無二 ★地獄と絶景野湯！【再】</title><desc lang="ja">原田龍二が個性豊かなスタッフたちと日本全国の絶景秘湯を目指す冒険バラエティ！誰も知らない、湯一無二の温泉をお届けします。</desc></programme>
+<programme start="20261204223000 +0000" stop="20261204230000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261204230000 +0000" stop="20261204233000 +0000" channel="TokyoMX1.jp"><title lang="ja">霜降り明星せいやのスーパーキングＴＶ ★ＭＣせいやの秘密の夢！「御殿」風トーク番組</title><desc lang="ja">ＭＣせいやの秘密の夢「せいや御殿」後編▼ドリームサポーター候補の芸人３人を加えたひな壇で大波乱が起きる!?</desc></programme>
+<programme start="20261204233000 +0000" stop="20261204234500 +0000" channel="TokyoMX1.jp"><title lang="ja">Ｄｏ！Ｆｉｓｈｉｎｇ ★～ランカーシーバスを狙え！秋の多摩川～</title><desc lang="ja">ルアーフィシングを中心とした身近な釣りをＨＯＷ ＴＯ形式で紹介！関東近郊で初心者にもわかりやすくをモットーに、いま流行りの釣りをお届けします。</desc></programme>
+<programme start="20261204234500 +0000" stop="20261205000000 +0000" channel="TokyoMX1.jp"><title lang="ja">比叡の光</title><desc lang="ja">文様に宿る祈り①</desc></programme>
+<programme start="20261205000000 +0000" stop="20261205010000 +0000" channel="TokyoMX1.jp"><title lang="ja">佐世保発！生放送テレビショッピング</title><desc lang="ja">佐世保発ショッピング 期間限定商品がお得</desc></programme>
+<programme start="20261205010000 +0000" stop="20261205020000 +0000" channel="TokyoMX1.jp"><title lang="ja">エンディング産業展２０２６特番～小柳ルミ子と巡る日本最大の終活産業専門展～</title><desc lang="ja">小柳ルミ子さんが国内最大級の終活展示会「エンディング産業展」を巡り、最新の葬儀や供養の選択肢を体感しながら、家族のこれからを考えるきっかけを届ける番組です。</desc></programme>
+<programme start="20261205020000 +0000" stop="20261205025500 +0000" channel="TokyoMX1.jp"><title lang="ja">佐世保発！生放送テレビショッピング</title><desc lang="ja">佐世保発ショッピング 期間限定商品がお得</desc></programme>
+<programme start="20261205025500 +0000" stop="20261205030000 +0000" channel="TokyoMX1.jp"><title lang="ja">ハッピーナッチョイ！</title><desc lang="ja">「コロナが明けたら、出掛けよう、誰かに会いに行こう」のメッセージを込めたミニアニメ！作品を通じてコロナ禍の子どもたちを応援します！</desc></programme>
+<programme start="20261205030000 +0000" stop="20261205030500 +0000" channel="TokyoMX1.jp"><title lang="ja">ＴＯＫＹＯ　ＭＸ　ＮＥＷＳ</title><desc lang="ja">東京の様々なニュースをお伝えします。</desc></programme>
+<programme start="20261205030500 +0000" stop="20261205040000 +0000" channel="TokyoMX1.jp"><title lang="ja">よしもと新喜劇</title><desc lang="ja">雨天ションプリーズ!?</desc></programme>
+<programme start="20261205040000 +0000" stop="20261205050000 +0000" channel="TokyoMX1.jp"><title lang="ja">佐世保発！生放送テレビショッピング</title><desc lang="ja">佐世保発ショッピング 期間限定商品がお得</desc></programme>
+<programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="TokyoMX1.jp"><title lang="ja">錦鯉が行く！のりのり散歩【字】</title><desc lang="ja">「豊平区水源池通エリア編」＃３</desc></programme>
+<programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205063000 +0000" stop="20261205065900 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205065900 +0000" stop="20261205070000 +0000" channel="TokyoMX1.jp"><title lang="ja">イベントガイド</title><desc lang="ja"/></programme>
+<programme start="20261205070000 +0000" stop="20261205073000 +0000" channel="TokyoMX1.jp"><title lang="ja">吉田類の酒場放浪記</title><desc lang="ja">新神戸「金盃 森井本店」／滝野「天国」</desc></programme>
+<programme start="20261205073000 +0000" stop="20261205080000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205080000 +0000" stop="20261205085500 +0000" channel="TokyoMX1.jp"><title lang="ja">【生】田村淳のキキタイ！　★２０２６年高市政権と日本の政治　臨時国会はどうなる？</title><desc lang="ja">２０２６年高市政権と日本の政治 臨時国会はどうなる？▼田村淳／中村仁美▼ジャーナリスト・鈴木哲夫／作家・古谷経衡／ＸＸＣＬＵＢ大島育宙／畠中夢叶</desc></programme>
+<programme start="20261205085500 +0000" stop="20261205090000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＴＯＫＹＯ　ＭＸ　ＮＥＷＳ</title><desc lang="ja">東京の様々なニュースをお伝えします。</desc></programme>
+<programme start="20261205090000 +0000" stop="20261205093000 +0000" channel="TokyoMX1.jp"><title lang="ja">サバンナ高橋の、サウナの神さま　★ゲスト／上田慎一郎</title><desc lang="ja">今回“ととのう”ゲストは、映画監督の上田慎一郎。「カメラを止めるな！」を超えた!?最新作「恋する地球人」公開直前！▼ビデオカメラを手にしたきっかけはヤクザとの…</desc></programme>
+<programme start="20261205093000 +0000" stop="20261205100000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="TokyoMX1.jp"><title lang="ja">最強無敵で何かやる！※全員います</title><desc lang="ja">総フォロワー数５００万人超のＶＴｕｂｅｒ「最強無敵連合」がバラエティのベタ企画に挑戦！ＭＣにきしたかの＆ダンビラムーチョを迎え、テレビのイロハを教わる！</desc></programme>
+<programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="TokyoMX1.jp"><title lang="ja">奈良ホテル　時を旅する、迎賓館</title><desc lang="ja">９月に西館がリニューアルした「奈良ホテル」を舞台に、歴史ある建築や受け継がれるおもてなし、本格フレンチなど、クラシックホテルならではの特別な時間を描く番組です。</desc></programme>
+<programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="TokyoMX1.jp"><title lang="ja">ドラマ「おいしい給食　ｓｅａｓｏｎ４」　★第７話【再】【字】</title><desc lang="ja">第７話「異世界給食に妄想が炸裂してしまった件」</desc></programme>
+<programme start="20261205123000 +0000" stop="20261205130000 +0000" channel="TokyoMX1.jp"><title lang="ja">音ボケＰＯＰＳ　★ゲストには、≒ＪＯＹより天野香乃愛、市原愛弓、江角怜音が登場！</title><desc lang="ja">今週は、ＩＭＡＬＵ、大地洋輔（ダイノジ）、橘ゆりか、古田愛理がゲストに旬なアーティストをお招きし、それぞれの音楽性や人間性を深掘りしていきます！</desc></programme>
+<programme start="20261205130000 +0000" stop="20261205133000 +0000" channel="TokyoMX1.jp"><title lang="ja">転生した大聖女は、聖女であることをひた隠す　＃１０「サザランドの嘆き」</title><desc lang="ja">規格外の力を持った少女が巻き起こす前世ひた隠しファンタジー開幕！</desc></programme>
+<programme start="20261205133000 +0000" stop="20261205140000 +0000" channel="TokyoMX1.jp"><title lang="ja">野生のラスボスが現れた！　＃２２「女神の手駒が現れた！」</title><desc lang="ja"/></programme>
+<programme start="20261205140000 +0000" stop="20261205143000 +0000" channel="TokyoMX1.jp"><title lang="ja">２２／７計算外　ｓｅａｓｏｎ３</title><desc lang="ja">秋元康が総合プロデュースするデジタル声優アイドル、２２／７（ナナブンノニジュウニ）の冠番組！</desc></programme>
+<programme start="20261205143000 +0000" stop="20261205150000 +0000" channel="TokyoMX1.jp"><title lang="ja">バーテックスフォース　＃１０「そこに君がいる」【字】</title><desc lang="ja">「ストライクウィッチーズ」「ビビッドレッド・オペレーション」の高村和宏監督が満を持しておくる、完全新作オリジナルＴＶアニメ</desc></programme>
+<programme start="20261205150000 +0000" stop="20261205153000 +0000" channel="TokyoMX1.jp"><title lang="ja">マジカル★エクスプローラー　＃１０「ショーツダンジョン」</title><desc lang="ja">憧れのゲーム世界を自由気ままに謳歌する転生魔術学園譚！</desc></programme>
+<programme start="20261205153000 +0000" stop="20261205160000 +0000" channel="TokyoMX1.jp"><title lang="ja">生徒会にも穴はある！　＃９「こまろと動物園」「ありすいんノーブラんど」</title><desc lang="ja">留年を回避するため水之江梅が入った生徒会は、何やら変わった子たちが勢揃い！個性豊かな仲間と紡ぐ、ドタバタ賑やかな日々が待ち受けていた！</desc></programme>
+<programme start="20261205160000 +0000" stop="20261205163000 +0000" channel="TokyoMX1.jp"><title lang="ja">「きみが死ぬまで恋をしたい」セレクション放送　＃１２「わたしのままで」</title><desc lang="ja">どんな現実が訪れようとも、生きていく。これはそんな少女たちが見つける、あどけない願いの物語。</desc></programme>
+<programme start="20261205163000 +0000" stop="20261205170000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205170000 +0000" stop="20261205173000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205173000 +0000" stop="20261205180000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205180000 +0000" stop="20261205183000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205183000 +0000" stop="20261205190000 +0000" channel="TokyoMX1.jp"><title lang="ja">日本のチカラ【字】</title><desc lang="ja">『鶴』 ヒロシマから旧ソ連の反戦歌</desc></programme>
+<programme start="20261205190000 +0000" stop="20261205193000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
+<programme start="20261205193000 +0000" stop="20261205200000 +0000" channel="TokyoMX1.jp"><title lang="ja">お買い物情報</title><desc lang="ja"/></programme>
 </tv>
