@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" ?><tv date="20261207">
 <channel id="NHKWorldPremium.jp"><display-name>NHK World Premium</display-name><icon src="https://i.imgur.com/4ESi2La.png"/><url>https://nhkworldpremium.com</url></channel>
 <channel id="NHKWorldPremium.jp"><display-name>NHK World Premium</display-name><icon src="https://i.imgur.com/4ESi2La.png"/><url>https://nhkworldpremium.com</url></channel>
+<programme start="20261206152200 +0000" stop="20261206152400 +0000" channel="NHKWorldPremium.jp"><title lang="en">Mini Program</title></programme>
+<programme start="20261206152400 +0000" stop="20261206153500 +0000" channel="NHKWorldPremium.jp"><title lang="en">The Great Nature 10min.</title></programme>
 <programme start="20261206153500 +0000" stop="20261206162000 +0000" channel="NHKWorldPremium.jp"><title lang="en">NHK Amateur Singing Contest</title><sub-title lang="en">&quot;Nagasaki City, Nagasaki Prefecture&quot;</sub-title></programme>
 <programme start="20261206162000 +0000" stop="20261206162500 +0000" channel="NHKWorldPremium.jp"><title lang="en">World Weather</title></programme>
 <programme start="20261206162500 +0000" stop="20261206163000 +0000" channel="NHKWorldPremium.jp"><title lang="en">Songs for Everyone</title></programme>
@@ -61,6 +63,8 @@
 <programme start="20261207143000 +0000" stop="20261207144000 +0000" channel="NHKWorldPremium.jp"><title lang="en">News Commentary</title></programme>
 <programme start="20261207144000 +0000" stop="20261207144500 +0000" channel="NHKWorldPremium.jp"><title lang="en">News &amp; Weather</title></programme>
 <programme start="20261207144500 +0000" stop="20261207152900 +0000" channel="NHKWorldPremium.jp"><title lang="en">International News Report 2026</title></programme>
+<programme start="20261206152200 +0000" stop="20261206152400 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ミニ番組</title></programme>
+<programme start="20261206152400 +0000" stop="20261206153500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">グレートネイチャー10min.</title></programme>
 <programme start="20261206153500 +0000" stop="20261206162000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">NHKのど自慢</title><sub-title lang="ja">長崎から生放送！▽前川清・徳永ゆうき　～長崎ブリックホールから中継～</sub-title></programme>
 <programme start="20261206162000 +0000" stop="20261206162500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261206162500 +0000" stop="20261206163000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">みんなのうた</title></programme>
@@ -110,7 +114,7 @@
 <programme start="20261207092500 +0000" stop="20261207095500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">モジバカリ</title><sub-title lang="ja">バカリズム藤本美貴▼石原良純の16万文字を考察▼凡人道とは？</sub-title></programme>
 <programme start="20261207095500 +0000" stop="20261207100000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261207100000 +0000" stop="20261207103000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">NHKニュース7</title></programme>
-<programme start="20261207103000 +0000" stop="20261207105700 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title></programme>
+<programme start="20261207103000 +0000" stop="20261207105700 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title><sub-title lang="ja">世界の未来が売買される！？「予測市場」の光と影</sub-title></programme>
 <programme start="20261207105700 +0000" stop="20261207114300 +0000" channel="NHKWorldPremium.jp"><title lang="ja">鶴瓶の家族に乾杯</title><sub-title lang="ja">めるるが十日町市で小学生とお友達に！鶴瓶は写真集の撮影！？</sub-title></programme>
 <programme start="20261207114300 +0000" stop="20261207114500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261207114500 +0000" stop="20261207120000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">首都圏ニュース845</title></programme>
@@ -207,7 +211,7 @@
 <programme start="20261207180000 +0000" stop="20261207182500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">おかあさんといっしょ</title></programme>
 <programme start="20261207182500 +0000" stop="20261207183000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ミニ番組</title></programme>
 <programme start="20261207183000 +0000" stop="20261207184500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">連続テレビ小説「ブラッサム」</title><sub-title lang="ja">（51）</sub-title></programme>
-<programme start="20261207184500 +0000" stop="20261207191200 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title></programme>
+<programme start="20261207184500 +0000" stop="20261207191200 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title><sub-title lang="ja">世界の未来が売買される！？「予測市場」の光と影</sub-title></programme>
 <programme start="20261207191200 +0000" stop="20261207191500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261207191500 +0000" stop="20261207200000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">鶴瓶の家族に乾杯</title><sub-title lang="ja">めるるが十日町市で小学生とお友達に！鶴瓶は写真集の撮影！？</sub-title></programme>
 <programme start="20261207200000 +0000" stop="20261207201000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">テレビ体操</title></programme>
@@ -223,7 +227,7 @@
 <programme start="20261208005500 +0000" stop="20261208010000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">みんなの体操</title></programme>
 <programme start="20261208010000 +0000" stop="20261208010500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース・気象情報</title></programme>
 <programme start="20261208010500 +0000" stop="20261208015000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">鶴瓶の家族に乾杯</title><sub-title lang="ja">めるるが十日町市で小学生とお友達に！鶴瓶は写真集の撮影！？</sub-title></programme>
-<programme start="20261208015000 +0000" stop="20261208021700 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title></programme>
+<programme start="20261208015000 +0000" stop="20261208021700 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title><sub-title lang="ja">世界の未来が売買される！？「予測市場」の光と影</sub-title></programme>
 <programme start="20261208021700 +0000" stop="20261208022000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ミニ番組</title></programme>
 <programme start="20261208022000 +0000" stop="20261208025000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ねほりんぱほりん</title><sub-title lang="ja">元極道その後の人生</sub-title></programme>
 <programme start="20261208025000 +0000" stop="20261208025500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">みんなのうた</title></programme>
@@ -254,7 +258,7 @@
 <programme start="20261208092500 +0000" stop="20261208095500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">天才てれびくんgrow</title></programme>
 <programme start="20261208095500 +0000" stop="20261208100000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261208100000 +0000" stop="20261208103000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">NHKニュース7</title></programme>
-<programme start="20261208103000 +0000" stop="20261208105700 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title></programme>
+<programme start="20261208103000 +0000" stop="20261208105700 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title><sub-title lang="ja">AI暴走で“人類滅亡”？どうすれば防げるか</sub-title></programme>
 <programme start="20261208105700 +0000" stop="20261208114300 +0000" channel="NHKWorldPremium.jp"><title lang="ja">うたコン</title><sub-title lang="ja">【いよいよ紅白】モナキ・純烈・ キュースト・天童</sub-title></programme>
 <programme start="20261208114300 +0000" stop="20261208114500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261208114500 +0000" stop="20261208120000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">首都圏ニュース845</title></programme>
@@ -344,7 +348,7 @@
 <programme start="20261208180000 +0000" stop="20261208182500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">おかあさんといっしょ</title></programme>
 <programme start="20261208182500 +0000" stop="20261208183000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ラーメンJAPAN 5min.</title></programme>
 <programme start="20261208183000 +0000" stop="20261208184500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">連続テレビ小説「ブラッサム」</title><sub-title lang="ja">（52）</sub-title></programme>
-<programme start="20261208184500 +0000" stop="20261208191200 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title></programme>
+<programme start="20261208184500 +0000" stop="20261208191200 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title><sub-title lang="ja">AI暴走で“人類滅亡”？どうすれば防げるか</sub-title></programme>
 <programme start="20261208191200 +0000" stop="20261208191500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261208191500 +0000" stop="20261208200000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">うたコン</title><sub-title lang="ja">【いよいよ紅白】モナキ・純烈・ キュースト・天童</sub-title></programme>
 <programme start="20261208200000 +0000" stop="20261208201000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">テレビ体操</title></programme>
@@ -359,7 +363,7 @@
 <programme start="20261209005500 +0000" stop="20261209010000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">みんなの体操</title></programme>
 <programme start="20261209010000 +0000" stop="20261209010500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース・気象情報</title></programme>
 <programme start="20261209010500 +0000" stop="20261209015000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">うたコン</title><sub-title lang="ja">【いよいよ紅白】モナキ・純烈・ キュースト・天童</sub-title></programme>
-<programme start="20261209015000 +0000" stop="20261209021700 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title></programme>
+<programme start="20261209015000 +0000" stop="20261209021700 +0000" channel="NHKWorldPremium.jp"><title lang="ja">クローズアップ現代</title><sub-title lang="ja">AI暴走で“人類滅亡”？どうすれば防げるか</sub-title></programme>
 <programme start="20261209021700 +0000" stop="20261209022000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ミニ番組</title></programme>
 <programme start="20261209022000 +0000" stop="20261209025000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">名将たちの勝負メシ</title><sub-title lang="ja">「豊臣兄弟！」スペシャル</sub-title></programme>
 <programme start="20261209025000 +0000" stop="20261209025500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">みんなのうた</title></programme>
@@ -630,7 +634,7 @@
 <programme start="20261212235000 +0000" stop="20261213000000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">デザイン あ neo</title></programme>
 <programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">日曜討論</title></programme>
 <programme start="20261213010000 +0000" stop="20261213010500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース・気象情報</title></programme>
-<programme start="20261213010500 +0000" stop="20261213012800 +0000" channel="NHKWorldPremium.jp"><title lang="ja">明日をまもるナビ</title></programme>
+<programme start="20261213010500 +0000" stop="20261213012800 +0000" channel="NHKWorldPremium.jp"><title lang="ja">明日をまもるナビ</title><sub-title lang="ja">（210）親子の命を守る“呼びかけ”とは？</sub-title></programme>
 <programme start="20261213012800 +0000" stop="20261213013000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ミニ番組</title></programme>
 <programme start="20261213013000 +0000" stop="20261213020000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">サイエンスZERO</title><sub-title lang="ja">ノーベル賞2026　硤(そ)合憲三さんSP　“ホモキラリティー”に魅せられて</sub-title></programme>
 <programme start="20261213020000 +0000" stop="20261213025000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">【プレミアムドラマ】今ここにある危機とぼくの好感度について</title><sub-title lang="ja">（アンコール）（3）</sub-title></programme>
@@ -651,7 +655,7 @@
 <programme start="20261213100000 +0000" stop="20261213103000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">NHKニュース7</title></programme>
 <programme start="20261213103000 +0000" stop="20261213105800 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ダーウィンが来た！</title><sub-title lang="ja">「クジラ300頭の大饗宴」</sub-title></programme>
 <programme start="20261213105800 +0000" stop="20261213110000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ミニ番組</title></programme>
-<programme start="20261213110000 +0000" stop="20261213120000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">大河ドラマ「豊臣兄弟！」</title></programme>
+<programme start="20261213110000 +0000" stop="20261213120000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">大河ドラマ「豊臣兄弟！」</title><sub-title lang="ja">＜終＞（48）天下の先に</sub-title></programme>
 <programme start="20261213120000 +0000" stop="20261213121500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース・気象情報</title></programme>
 <programme start="20261213121500 +0000" stop="20261213130000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">極上！鉄道ごはん旅</title><sub-title lang="ja">新潟の美味と豪華観光列車　編</sub-title></programme>
 <programme start="20261213130000 +0000" stop="20261213135000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">【プレミアムドラマ】今ここにある危機とぼくの好感度について</title><sub-title lang="ja">（アンコール）（4）</sub-title></programme>
@@ -762,12 +766,12 @@
 <programme start="20261212010000 +0000" stop="20261212010500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース・気象情報</title></programme>
 <programme start="20261212010500 +0000" stop="20261212013300 +0000" channel="NHKWorldPremium.jp"><title lang="ja">1分小説</title><sub-title lang="ja">川島明MC新番組！芸能人が600字のショート小説で競い合う</sub-title></programme>
 <programme start="20261212013300 +0000" stop="20261212020600 +0000" channel="NHKWorldPremium.jp"><title lang="ja">有吉のお金発見　突撃！カネオくん</title><sub-title lang="ja">選　時代に合わせて進化！マネキンのヒミツ</sub-title></programme>
-<programme start="20261212020600 +0000" stop="20261212023000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">うまいッ！</title></programme>
+<programme start="20261212020600 +0000" stop="20261212023000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">うまいッ！</title><sub-title lang="ja">新たな挑戦応援企画！世界が認めた那須のチーズ　栃木・大田原市</sub-title></programme>
 <programme start="20261212023000 +0000" stop="20261212025000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ドキュメント20min.</title><sub-title lang="ja">選　はじまりの空</sub-title></programme>
 <programme start="20261212025000 +0000" stop="20261212025600 +0000" channel="NHKWorldPremium.jp"><title lang="ja">みんなのうた</title></programme>
 <programme start="20261212025600 +0000" stop="20261212030000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261212030000 +0000" stop="20261212031500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース</title></programme>
-<programme start="20261212031500 +0000" stop="20261212034000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">探検ファクトリー</title></programme>
+<programme start="20261212031500 +0000" stop="20261212034000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">探検ファクトリー</title><sub-title lang="ja">丈夫さと精度にこだわりが！東京・手帳工場</sub-title></programme>
 <programme start="20261212034000 +0000" stop="20261212034500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ラーメンJAPAN 5min.</title></programme>
 <programme start="20261212034500 +0000" stop="20261212040000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">連続テレビ小説「ブラッサム」</title><sub-title lang="ja">第11週</sub-title></programme>
 <programme start="20261212040000 +0000" stop="20261212040500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース・気象情報</title></programme>
@@ -844,7 +848,7 @@
 <programme start="20261213100000 +0000" stop="20261213103000 +0000" channel="NHKWorldPremium.jp"><title lang="en">NHK News 7</title></programme>
 <programme start="20261213103000 +0000" stop="20261213105800 +0000" channel="NHKWorldPremium.jp"><title lang="en">Darwin&apos;s Amazing Animals</title><sub-title lang="en">&quot;Humpback Whale&quot;</sub-title></programme>
 <programme start="20261213105800 +0000" stop="20261213110000 +0000" channel="NHKWorldPremium.jp"><title lang="en">Mini Program</title></programme>
-<programme start="20261213110000 +0000" stop="20261213120000 +0000" channel="NHKWorldPremium.jp"><title lang="en">Historical Drama &quot;BROTHERS IN ARMS&quot;</title></programme>
+<programme start="20261213110000 +0000" stop="20261213120000 +0000" channel="NHKWorldPremium.jp"><title lang="en">Historical Drama &quot;BROTHERS IN ARMS&quot;</title><sub-title lang="en">Ep. 48 (Final)</sub-title></programme>
 <programme start="20261213120000 +0000" stop="20261213121500 +0000" channel="NHKWorldPremium.jp"><title lang="en">News &amp; Weather</title></programme>
 <programme start="20261213121500 +0000" stop="20261213130000 +0000" channel="NHKWorldPremium.jp"><title lang="en">Exquisite Railway Gourmet Trip: Niigata</title></programme>
 <programme start="20261213130000 +0000" stop="20261213135000 +0000" channel="NHKWorldPremium.jp"><title lang="en">Premium Drama “Our Scandals and My Public Image”</title><sub-title lang="en">Encore Ep. 4</sub-title></programme>
@@ -911,7 +915,7 @@
 <programme start="20261211092500 +0000" stop="20261211095500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">天才てれびくんgrow</title></programme>
 <programme start="20261211095500 +0000" stop="20261211100000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261211100000 +0000" stop="20261211103000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">NHKニュース7</title></programme>
-<programme start="20261211103000 +0000" stop="20261211105700 +0000" channel="NHKWorldPremium.jp"><title lang="ja">首都圏情報　ネタドリ！</title></programme>
+<programme start="20261211103000 +0000" stop="20261211105700 +0000" channel="NHKWorldPremium.jp"><title lang="ja">首都圏情報　ネタドリ！</title><sub-title lang="ja">あなたの疲れた脳“整えて”みませんか？</sub-title></programme>
 <programme start="20261211105700 +0000" stop="20261211114300 +0000" channel="NHKWorldPremium.jp"><title lang="ja">チコちゃんに叱られる！</title><sub-title lang="ja">▽歌舞伎町？▽サンタクロース？▽すき焼き？</sub-title></programme>
 <programme start="20261211114300 +0000" stop="20261211114500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261211114500 +0000" stop="20261211120000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">首都圏ニュース845</title></programme>
